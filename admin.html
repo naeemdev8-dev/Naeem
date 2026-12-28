@@ -7,7 +7,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src https://api.github.com; img-src 'self' blob:; media-src 'self' blob:">
 <title>Manage Samples</title>
 <style>
-:root{--ink:#111;--ground:#F5F3EE;--accent:#FF7A45;--muted:#444;--line:#E4E1D8}
+:root{--ink:#0F1B33;--ground:#F1F5FC;--accent:#1D4ED8;--muted:#4C5870;--line:#D3DCEC}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 #manager{display:flex;flex-direction:column;gap:20px}
@@ -20,7 +20,7 @@ p{margin:0;color:var(--muted)}
 label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600}
 input{width:100%;min-height:44px;padding:10px 12px;font:inherit;font-weight:400;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:inherit}
 .btn{align-self:flex-start;min-height:44px;padding:10px 20px;font:inherit;font-weight:600;border:1.5px solid var(--ink);border-radius:999px;background:transparent;color:inherit;cursor:pointer}
-.btn-accent{background:var(--accent);border-color:var(--accent)}
+.btn-accent{background:var(--accent);border-color:var(--accent);color:#fff}
 .btn:disabled{opacity:.5;cursor:default}
 .row{display:flex;flex-wrap:wrap;gap:10px}
 .item{display:flex;flex-wrap:wrap;gap:16px;padding-top:16px;border-top:1.5px solid var(--line)}
@@ -49,10 +49,11 @@ input{width:100%;min-height:44px;padding:10px 12px;font:inherit;font-weight:400;
   <div id="manager" hidden>
     <form class="card" id="add">
       <h2>Add a video or image</h2>
-      <p class="note">Only add files and text you're allowed to show. No client names or other brands, except Daiichi Technologies.</p>
+      <p class="note">Only add files and text you're allowed to show. Brands you can show: Daiichi Technologies, NS Japan Auto, Daiichi Marketing and Daiichi Real Estate. No other client names.</p>
       <label>Video (MP4 or WebM, up to 50 MB) or image (JPG, PNG or WebP, up to 10 MB) <input id="file" type="file" accept=".mp4,.webm,.jpg,.jpeg,.png,.webp,video/mp4,video/webm,image/jpeg,image/png,image/webp" required></label>
       <label>Title <input id="title" required maxlength="80"></label>
-      <label>Label (optional) <input id="badge" maxlength="30" placeholder="AI Video Ad"></label>
+      <label>Brand (this makes the brand buttons on your site) <input id="badge" maxlength="30" list="brands" placeholder="Choose a brand"></label>
+      <datalist id="brands"><option value="Daiichi Technologies"><option value="NS Japan Auto"><option value="Daiichi Marketing"><option value="Daiichi Real Estate"></datalist>
       <label>Short description (optional) <input id="description" maxlength="120"></label>
       <button class="btn btn-accent" type="submit">Upload and publish</button>
     </form>
@@ -216,7 +217,7 @@ function render(){
     var fields = document.createElement('div');
     fields.className = 'fields';
     fields.appendChild(field('Title', 'title', item));
-    fields.appendChild(field('Label', 'badge', item));
+    fields.appendChild(field('Brand', 'badge', item));
     fields.appendChild(field('Description', 'description', item));
     var actions = document.createElement('div');
     actions.className = 'row';

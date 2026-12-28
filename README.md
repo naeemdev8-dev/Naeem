@@ -8,16 +8,16 @@ Live site: https://naeemdev8-dev.github.io/Naeem/
 
 These apply to every update.
 
-- **Brand:** Daiichi Technologies is the only brand shown.
-- **Client names:** no client names anywhere, except the one testimonial below.
+- **Brand:** Daiichi Technologies, NS Japan Auto, Daiichi Marketing and Daiichi Real Estate are the only brands shown.
+- **Client names:** no other client names anywhere, except the one testimonial below.
 - **Testimonials:** the only one allowed is Muhammad Nadeem (spelled N-a-d-e-e-m), Daiichi Technologies.
 - **No made-up proof:** never add reviews, ratings, results or client names that aren't real and approved by the site owner.
 
 ## Add or change samples
 
-Click **+ Add video or image** above the samples on the site. It only shows in a browser where you've connected your token. On a new device, click **Manage samples** at the bottom of the site, or go to https://naeemdev8-dev.github.io/Naeem/admin.html. Then paste your GitHub access token if asked, and add, edit, reorder or remove samples. Changes appear on the site within a few minutes.
+Click **+ Add video or image** above the samples on the site. It only shows in a browser where you've connected your token. The **Manage samples** link at the bottom is hidden from visitors in the same way. On a new device, go to https://naeemdev8-dev.github.io/Naeem/admin.html. Then paste your GitHub access token if asked, and add, edit, reorder or remove samples. Changes appear on the site within a few minutes.
 
-- Videos: MP4 or WebM, up to 50 MB each. Vertical (9:16) fits best.
+- Videos: MP4 or WebM, up to 50 MB each. Vertical (9:16) fits best. Smaller files start faster, so aim for under 5 MB.
 - Images: JPG, PNG or WebP, up to 10 MB each.
 
 To create the token, go to https://github.com/settings/personal-access-tokens/new, select only the `Naeem` repository, and give it **Contents: Read and write**. Keep it private, like a password.
